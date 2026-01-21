@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MOSOPOPI | Tech & Learning</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: #fff;
+    }
+
+    header {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 18px;
+      opacity: 0.9;
+    }
+
+    section {
+      max-width: 900px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.08);
+      border-radius: 16px;
+      padding: 30px;
+      margin-bottom: 30px;
+    }
+
+    h2 {
+      color: #00c6ff;
+      margin-bottom: 15px;
+    }
+
+    ul li {
+      margin-bottom: 8px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 20px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-top: 15px;
+    }
+
+    .btn-telegram {
+      background: #229ED9;
+      color: #fff;
+    }
+
+    .btn-whatsapp {
+      background: #25D366;
+      color: #000;
+    }
+
+    form input, form button {
+      width: 100%;
+      padding: 12px;
+      margin-top: 10px;
+      border-radius: 8px;
+      border: none;
+      font-size: 15px;
+    }
+
+    form input {
+      color: #000;
+    }
+
+    form button {
+      background: #00c6ff;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      font-size: 14px;
+      opacity: 0.85;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>MOSOPOPI</h1>
+  <p>Tech learner • Digital creator • Building my future</p>
+</header>
+
+<section>
+
+  <div class="card">
+    <h2>About Me</h2>
+    <p>
+      I’m <strong>MOSOPOPI</strong>, a passionate tech learner focused on programming,
+      digital skills, and growth. I share my learning journey to inspire others
+      and grow together.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>My Tech</h2>
+    <ul>
+      <li>Programming & coding fundamentals</li>
+      <li>Python learning & practice</li>
+      <li>Digital creativity & problem solving</li>
+      <li>Growth mindset & consistency</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Join My Channel</h2>
+    <p>Register and join my Telegram channel for tech updates.</p>
+
+    <form onsubmit="joinTelegram(event)">
+      <input type="text" placeholder="first and last  Name" required>
+      <input type="email" placeholder="input Email" required>
+      <button type="submit">Register & Join</button>
+    </form>
+
+    <a class="btn btn-telegram" href="https://t.me/MOSOPOPI" target="_blank">
+      Join Telegram Channel
+    </a>
+  </div>
+
+  <div class="card">
+    <h2>Contact Me</h2>
+    <a class="btn btn-whatsapp"
+       href="https://wa.me/2347037263260"
+       target="_blank">
+      Chat on WhatsApp
+    </a>
+  </div>
+</section>
+<footer>
+  © 2026 MOSOPOPI <br>
+  📞 07037263260 | 🔗 @MOSOPOPI
+</footer>
+
+<script>
+  function joinTelegram(e) {
+    e.preventDefault();
+    alert("Registration successful! You’ll be redirected to Telegram.");
+    window.open("https://t.me/MOSOPOPI", "_blank");
+  }
+</script>
+
+</body>
+</html>
